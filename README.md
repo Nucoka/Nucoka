@@ -33,7 +33,7 @@ I enjoy exploring new applications, building custom tools and experimenting with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,c,cs,java,py,html,css&theme=dark&perline=9"/>
+<img src="https://skillicons.dev/icons?i=cs,java,kotlin,sh,html,css&theme=dark&perline=9"/>
 
 </div>
 
