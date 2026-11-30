@@ -25,7 +25,7 @@ I enjoy exploring new applications, building custom tools and experimenting with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=figma,ps,ae,idea,blender,unity,unreal,godot&theme=dark&perline=9"/>
+<img src="https://skillicons.dev/icons?i=figma,ps,ae,idea,blender&theme=dark&perline=9"/>
 
 </div>
 
@@ -33,7 +33,7 @@ I enjoy exploring new applications, building custom tools and experimenting with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,java,kotlin,sh,html,css&theme=dark&perline=9"/>
+<img src="https://skillicons.dev/icons?i=cs,java,kotlin,bash,html,css&theme=dark&perline=9"/>
 
 </div>
 
@@ -41,14 +41,7 @@ I enjoy exploring new applications, building custom tools and experimenting with
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=windows,linux,arch,bash,powershell,docker,git,github&theme=dark&perline=9"/>
+<img src="https://skillicons.dev/icons?i=windows,linux,arch,powershell,docker,git,github&theme=dark&perline=9"/>
 
 </div>
 
-## 05 — HARDWARE & OTHER
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=arduino,raspberrypi,postgres,mongodb,postman,cloudflare,vercel&theme=dark&perline=9"/>
-
-</div>
